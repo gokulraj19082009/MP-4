@@ -5,5 +5,6 @@ Input:
 
 Output:
 
-<img width="1122" height="787" alt="Screenshot 2026-12-01 180654" src="https://github.com/user-attachments/assets/4fae269b-d4b4-4e77-bd96-66466874c087" />
+<img width="971" height="707" alt="Screenshot 2026-12-01 200719" src="https://github.com/user-attachments/assets/856fe45b-b72a-49f5-9fd3-3d38248478c8" />
+
 
